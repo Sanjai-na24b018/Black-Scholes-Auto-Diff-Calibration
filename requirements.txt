@@ -1,0 +1,11 @@
+torch
+yfinance
+pandas
+numpy
+scipy
+plotly
+streamlit
+fredapi
+matplotlib
+python-dotenv
+tqdm
